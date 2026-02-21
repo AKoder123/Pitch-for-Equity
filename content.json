@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "deckId": "blue-white-001",
+    "title": "Blue & White",
+    "theme": "blue-white"
+  },
+  "slides": [
+    {
+      "type": "title",
+      "headline": "Blue & White",
+      "subheadline": "A clean palette for crisp, modern presentations"
+    },
+    {
+      "type": "content",
+      "headline": "Why this palette works",
+      "bullets": [
+        "High contrast for instant readability",
+        "Calm tone that feels enterprise-ready",
+        "Simple base for strong hierarchy",
+        "Accents guide attention without noise"
+      ]
+    },
+    {
+      "type": "content",
+      "headline": "Core colors",
+      "bullets": [
+        "Background: white",
+        "Primary: deep blue",
+        "Secondary: soft blue tint",
+        "Text: near-black",
+        "Borders: light blue-gray"
+      ],
+      "note": "Swap the blue hue to match your brand."
+    },
+    {
+      "type": "content",
+      "headline": "UI building blocks",
+      "bullets": [
+        "Cards with soft borders",
+        "Pills for labels and tags",
+        "Split grids for comparisons",
+        "Callouts for key takeaways",
+        "Progress cue for navigation"
+      ]
+    },
+    {
+      "type": "closing",
+      "headline": "Next step",
+      "subheadline": "Drop in your content \u2014 keep the blue & white polish.",
+      "bullets": [
+        "Replace text in content.json only",
+        "Press Space to present",
+        "Works at 100% zoom"
+      ]
+    }
+  ]
+}
